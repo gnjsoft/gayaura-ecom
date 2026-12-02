@@ -1,0 +1,6 @@
+{
+  "name": "CeraVault — Wax Fragment Commerce & Supply Chain",
+  "description": "Multi-design wax fragment e-commerce storefront with real-time inventory analytics, predictive replenishment, supplier performance, multi-currency cross-border logistics, and WMS synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
